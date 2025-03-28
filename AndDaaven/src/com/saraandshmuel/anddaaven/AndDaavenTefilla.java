@@ -32,7 +32,9 @@ import android.widget.ArrayAdapter;
 import android.widget.ScrollView;
 import android.widget.Toast;
 
-public class AndDaavenTefilla extends Activity implements
+import androidx.appcompat.app.AppCompatActivity;
+
+public class AndDaavenTefilla extends AppCompatActivity implements
 		OnSharedPreferenceChangeListener, TextWatcher,
 		android.content.DialogInterface.OnClickListener,
 		View.OnTouchListener,

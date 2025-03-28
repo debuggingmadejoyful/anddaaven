@@ -20,13 +20,15 @@ import android.widget.AdapterView.OnItemSelectedListener;
 import android.widget.Button;
 import android.widget.Spinner;
 
+import androidx.appcompat.app.AppCompatActivity;
+
 
 /**
  * Main activity of the AndSiddur application
  * @author shmuelp
  *
  */
-public class AndDaavenSplash extends Activity implements OnClickListener, OnItemSelectedListener {
+public class AndDaavenSplash extends AppCompatActivity implements OnClickListener, OnItemSelectedListener {
 
 	static final String TAG = "AndDaavenSplash";
 	private AndDaavenChangelogController changelogController;

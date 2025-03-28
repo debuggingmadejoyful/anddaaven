@@ -2,7 +2,8 @@ package com.saraandshmuel.anddaaven;
 import android.os.Bundle;
 import android.util.Log;
 import android.annotation.TargetApi;
-import android.app.ActionBar;
+
+import androidx.appcompat.app.ActionBar;
 
 @TargetApi(14)
 public class AndDaavenTefillaIcs extends AndDaavenTefillaHoneycomb
@@ -18,7 +19,7 @@ public class AndDaavenTefillaIcs extends AndDaavenTefillaHoneycomb
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
-		ActionBar actionBar=getActionBar();
+		ActionBar actionBar=getSupportActionBar();
 		actionBar.setHomeButtonEnabled(true);
 		actionBar.setDisplayHomeAsUpEnabled(true);
 	}

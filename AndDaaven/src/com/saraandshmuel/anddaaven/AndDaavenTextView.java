@@ -7,7 +7,7 @@ import java.util.Queue;
 import android.content.Context;
 import android.graphics.Canvas;
 
-public class AndDaavenTextView extends TextView
+public class AndDaavenTextView extends androidx.appcompat.widget.AppCompatTextView
 {
 	protected Queue<Runnable> afterDrawRunnables_;
 

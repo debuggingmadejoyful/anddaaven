@@ -1,4 +1,9 @@
-<resources>
-    <style name="MyLight" parent="@android:style/Theme.Light"/>
-    <style name="MyDark" parent="@android:style/Theme.Black"/>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AndDaaven2" parent="Theme.Material3.Light">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.AndDaaven2" parent="Base.Theme.AndDaaven2" />
 </resources>

@@ -39,9 +39,9 @@ public class AndDaavenBaseView
 	
 	public int getNightModeStyle(AndDaavenBaseModel model) {
 		if (getNightMode())
-			return R.style.MyDark;
+			return R.style.Base_Theme_AndDaaven2;
 		else
-			return R.style.MyLight;
+			return R.style.Theme_AndDaaven2;
 	}
 
 	public boolean getNightMode() {
@@ -69,7 +69,7 @@ public class AndDaavenBaseView
 		Log.v(TAG, "setNightMode() beginning");
 		boolean nightMode = getNightMode(context);
 		if (nightMode) {
-			context.setTheme(R.style.MyDark);
+			context.setTheme(R.style.Theme_AndDaaven2);
 		}
 		Log.v(TAG, "setNightMode() ending");
 	}

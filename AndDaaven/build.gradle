@@ -1,10 +1,8 @@
 buildscript {
     repositories {
-        jcenter()
-        maven {
-            url 'https://maven.google.com/'
-            name 'Google'
-        }
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:8.7.1'
@@ -15,12 +13,19 @@ apply plugin: 'com.android.application'
 dependencies {
     implementation fileTree(dir: 'lib', include: '*.jar')
     implementation files('lib/acra-2.0.3.jar')
+    implementation 'com.google.android.material:material:1.13.0-alpha12'
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.3.0'
+    def appcompat_version = "1.7.0"
+
+    implementation "androidx.appcompat:appcompat:$appcompat_version"
 }
 
 android {
+    defaultConfig {
+        minSdkVersion 34
+    }
     namespace "com.saraandshmuel.anddaaven"
-    compileSdkVersion 34
-
+    compileSdkVersion "android-34"
     sourceSets {
         main {
             manifest.srcFile 'AndroidManifest.xml'
@@ -48,4 +53,6 @@ android {
 
 repositories {
     google()
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
 }

@@ -5,6 +5,8 @@ import android.util.Log;
 import android.view.MenuItem;
 import android.os.Bundle;
 
+import androidx.appcompat.app.ActionBar;
+
 @TargetApi(11)
 public class AndDaavenTefillaHoneycomb extends AndDaavenTefillaFroyo
 {
@@ -19,8 +21,10 @@ public class AndDaavenTefillaHoneycomb extends AndDaavenTefillaFroyo
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
-		getActionBar().setTitle(model.getTefillaName());
-		getActionBar().setSubtitle(model.getDateString());
+		ActionBar actionBar = getSupportActionBar();
+
+		getSupportActionBar().setTitle(model.getTefillaName());
+		getSupportActionBar().setSubtitle(model.getDateString());
 	}
 	
 	@Override

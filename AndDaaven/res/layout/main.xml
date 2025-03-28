@@ -1,18 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:layout_width="fill_parent"
-    android:layout_height="fill_parent"
-    >
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:fitsSystemWindows="true"
+	tools:context=".AndDaavenSplash">
     <Spinner android:id="@+id/NusachSpinner" android:layout_height="wrap_content" android:layout_width="match_parent" android:entries="@array/Nusach" android:visibility="gone"/>
-    <ScrollView android:id="@+id/MainScreenScrollView" android:layout_height="wrap_content" android:layout_width="fill_parent"><LinearLayout android:id="@+id/LinearLayout02" android:layout_height="wrap_content" android:orientation="vertical" android:layout_width="fill_parent">
-		<Button android:layout_height="wrap_content" android:id="@+id/ShacharitButton" android:text=" Shacharit שחרית " android:layout_width="fill_parent" android:textSize="19sp"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/MinchaButton" android:text=" Mincha מנחה " android:layout_width="fill_parent" android:textSize="19sp"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/MinchaFastDayButton" android:text=" Mincha (fast day) מנחה לתענית ציבור " android:layout_width="fill_parent" android:textSize="19sp" android:visibility="gone"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/MaarivButton" android:text=" Ma'ariv מעריב " android:layout_width="fill_parent" android:textSize="19sp"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/BerachotButton" android:text=" Berachot ברכות " android:layout_width="fill_parent" android:textSize="19sp"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/KiddushLevanaButton" android:text=" Kiddush Levana קידוש לבנה " android:layout_width="fill_parent" android:textSize="19sp"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/ChanukkaButton" android:text=" Chanukka חנוכה " android:layout_width="fill_parent" android:textSize="19sp" android:visibility="visible"/>
-		<Button android:layout_height="wrap_content" android:id="@+id/EstherButton" android:text=" Esther אסתר " android:layout_width="fill_parent" android:textSize="19sp" android:visibility="visible"/>
-			</LinearLayout></ScrollView>
-</LinearLayout>
+	<androidx.core.widget.NestedScrollView
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+
+		<LinearLayout
+			android:id="@+id/LinearLayout02"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical">
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/ShacharitButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Shacharit שחרית "
+				android:textSize="19sp" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/MinchaButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Mincha מנחה "
+				android:textSize="19sp" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/MinchaFastDayButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Mincha (fast day) מנחה לתענית ציבור "
+				android:textSize="19sp"
+				android:visibility="gone" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/MaarivButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Ma'ariv מעריב "
+				android:textSize="19sp" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/BerachotButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Berachot ברכות "
+				android:textSize="19sp" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/KiddushLevanaButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Kiddush Levana קידוש לבנה "
+				android:textSize="19sp" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/ChanukkaButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Chanukka חנוכה "
+				android:textSize="19sp"
+				android:visibility="visible" />
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/EstherButton"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:text=" Esther אסתר "
+				android:textSize="19sp"
+				android:visibility="visible" />
+		</LinearLayout></androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
